@@ -1,0 +1,77 @@
+[00:00:00.403] Server  LOG      ✓ Ready in 302ms
+[00:00:01.415] Server  ERROR    ⨯ ReferenceError: matches is not defined
+[00:00:01.689] Browser ERROR   uncaughtError: ReferenceError: matches is not defined
+[00:00:07.657] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:00:07.706] Server  LOG      ✓ Compiled in 13ms
+[00:00:07.717] Server  ERROR    ⨯ ReferenceError: matches is not defined
+[00:00:08.057] Browser ERROR   uncaughtError: ReferenceError: matches is not defined
+[00:00:10.038] Server  ERROR    ⨯ ReferenceError: matches is not defined
+[00:00:10.225] Browser ERROR   uncaughtError: ReferenceError: matches is not defined
+[00:00:21.846] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:00:21.910] Server  LOG      ✓ Compiled in 33ms
+[00:02:36.972] Server  LOG      ✓ Compiled in 12ms
+[00:02:37.096] Browser ERROR   uncaughtError: TypeError: Cannot read properties of undefined (reading 'length')
+[00:02:46.100] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:02:46.144] Server  LOG      ✓ Compiled in 12ms
+[00:02:52.907] Server  LOG      ✓ Compiled in 8ms
+[00:09:56.111] Server  LOG      ✓ Compiled in 15ms
+[00:09:57.314] Server  LOG      ✓ Compiled in 7ms
+[00:10:22.671] Server  LOG      ✓ Compiled in 8ms
+[00:10:23.905] Server  LOG      ✓ Compiled in 8ms
+[00:10:29.025] Server  LOG      ✓ Compiled in 6ms
+[00:10:31.207] Server  LOG      ✓ Compiled in 6ms
+[00:11:01.156] Server  LOG      ✓ Compiled in 8ms
+[00:13:26.685] Server  LOG      ✓ Compiled in 17ms
+[00:13:27.098] Browser ERROR   uncaughtError: TypeError: Cannot read properties of undefined (reading 'length')
+[00:13:41.224] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:13:41.273] Server  LOG      ✓ Compiled in 11ms
+[00:13:41.287] Server  ERROR    ⨯ TypeError: Cannot read properties of undefined (reading 'length')
+[00:13:42.100] Browser ERROR   uncaughtError: TypeError: Cannot read properties of undefined (reading 'length')
+[00:13:49.495] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:13:49.539] Server  LOG      ✓ Compiled in 6ms
+[00:14:21.756] Browser ERROR   Error fetching series: {}
+[00:14:27.872] Browser ERROR   Error fetching series: {}
+[00:16:54.639] Server  LOG      ✓ Compiled in 16ms
+[00:18:13.182] Server  LOG      ✓ Compiled in 5ms
+[00:18:14.096] Browser ERROR   ./Desktop/vibeDashboard/app/page.tsx:39:20
+Parsing ecmascript source code failed
+  37 |       name: "India tour of England, 2025",
+  38 |       year: "2025",
+> 39 |       seriesId: ""8f227d30-17ca-4b64-9896-90fb2521f78f", // Placeholder
+     |                    ^
+  40 |     },
+  41 |     {
+  42 |       id: 3,
+
+Identifier cannot follow number
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/vibeDashboard/app/page.tsx [Client Component Browser]
+    ./Desktop/vibeDashboard/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/vibeDashboard/app/page.tsx [Client Component SSR]
+    ./Desktop/vibeDashboard/app/page.tsx [Server Component]
+[00:18:42.000] Server  LOG      ✓ Compiled in 5ms
+[00:18:43.096] Browser ERROR   ./Desktop/vibeDashboard/app/page.tsx:43:13
+Parsing ecmascript source code failed
+  41 |     {
+  42 |       id: 3,
+> 43 |       name: "\",
+     |             ^^^^
+  44 |       year: "2025",
+  45 |       seriesId: "placeholder-id-3", // Placeholder
+  46 |     },
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/vibeDashboard/app/page.tsx [Client Component Browser]
+    ./Desktop/vibeDashboard/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/vibeDashboard/app/page.tsx [Client Component SSR]
+    ./Desktop/vibeDashboard/app/page.tsx [Server Component]
+[00:18:49.283] Server  LOG      ✓ Compiled in 7ms
